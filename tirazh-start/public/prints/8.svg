@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" font-family="Arial, sans-serif" fill="#151815">
+<rect width="480" height="640" fill="#eae0cd"/>
+<path d="M32 29h416v3H32Z" fill="#151815"/><text x="32" y="63" fill="#151815" font-size="18" font-weight="700" letter-spacing="4" >BALANCE</text><text x="416" y="63" fill="#151815" font-size="18" font-weight="700" letter-spacing="0" >08</text><circle cx="290" cy="171" r="82" fill="#a8583e"/><path d="M34 273h412a206 179 0 0 1-412 0" fill="#333c2d"/><path d="M80 594a160 143 0 0 1 320 0Z" fill="#ad7554"/><path d="M32 611h416v3H32Z" fill="#151815"/>
+</svg>

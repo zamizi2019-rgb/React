@@ -1,0 +1,10 @@
+[
+  {"id":1,"title":"Баухаус","category":"Геометрия","price":35,"image":"/prints/1.svg"},
+  {"id":2,"title":"Фудзи на рассвете","category":"Природа","price":42,"image":"/prints/2.svg"},
+  {"id":3,"title":"Джаз в полночь","category":"Типографика","price":38,"image":"/prints/3.svg"},
+  {"id":4,"title":"Ботаника","category":"Природа","price":30,"image":"/prints/4.svg"},
+  {"id":5,"title":"Орбита","category":"Геометрия","price":45,"image":"/prints/5.svg"},
+  {"id":6,"title":"Каспий","category":"Природа","price":40,"image":"/prints/6.svg"},
+  {"id":7,"title":"Ритм","category":"Типографика","price":32,"image":"/prints/7.svg"},
+  {"id":8,"title":"Баланс","category":"Геометрия","price":36,"image":"/prints/8.svg"}
+]

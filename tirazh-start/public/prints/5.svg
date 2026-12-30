@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" font-family="Arial, sans-serif" fill="#151815">
+<rect width="480" height="640" fill="#eeaa16"/>
+<text x="20" y="50" fill="#151815" font-size="29" font-weight="700" letter-spacing="4" >ORBITAL</text><text x="397" y="50" fill="#151815" font-size="28" font-weight="700" letter-spacing="0" >05</text><ellipse cx="240" cy="322" rx="212" ry="245" fill="none" stroke="#171518" stroke-width="6" transform="rotate(-42 240 322)"/>
+<ellipse cx="240" cy="322" rx="202" ry="232" fill="none" stroke="#171518" stroke-width="6" transform="rotate(-33 240 322)"/>
+<ellipse cx="240" cy="322" rx="192" ry="219" fill="none" stroke="#171518" stroke-width="6" transform="rotate(-24 240 322)"/>
+<ellipse cx="240" cy="322" rx="182" ry="206" fill="none" stroke="#171518" stroke-width="6" transform="rotate(-15 240 322)"/>
+<ellipse cx="240" cy="322" rx="172" ry="193" fill="none" stroke="#171518" stroke-width="6" transform="rotate(-6 240 322)"/>
+<ellipse cx="240" cy="322" rx="162" ry="180" fill="none" stroke="#171518" stroke-width="6" transform="rotate(3 240 322)"/>
+<ellipse cx="240" cy="322" rx="152" ry="167" fill="none" stroke="#171518" stroke-width="6" transform="rotate(12 240 322)"/>
+<ellipse cx="240" cy="322" rx="142" ry="154" fill="none" stroke="#171518" stroke-width="6" transform="rotate(21 240 322)"/>
+<ellipse cx="240" cy="322" rx="132" ry="141" fill="none" stroke="#171518" stroke-width="6" transform="rotate(30 240 322)"/>
+<ellipse cx="240" cy="322" rx="122" ry="128" fill="none" stroke="#171518" stroke-width="6" transform="rotate(39 240 322)"/>
+<ellipse cx="240" cy="322" rx="112" ry="115" fill="none" stroke="#171518" stroke-width="6" transform="rotate(48 240 322)"/>
+<ellipse cx="240" cy="322" rx="102" ry="102" fill="none" stroke="#171518" stroke-width="6" transform="rotate(57 240 322)"/>
+<ellipse cx="240" cy="322" rx="92" ry="89" fill="none" stroke="#171518" stroke-width="6" transform="rotate(66 240 322)"/>
+<ellipse cx="240" cy="322" rx="82" ry="76" fill="none" stroke="#171518" stroke-width="6" transform="rotate(75 240 322)"/><circle cx="239" cy="325" r="54" fill="#151815"/><text x="24" y="609" fill="#151815" font-size="17" font-weight="700" letter-spacing="2" >SYSTEMS OF MOTION</text>
+</svg>
